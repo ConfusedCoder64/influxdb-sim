@@ -1,0 +1,1 @@
+./influxdb3 query "SELECT * FROM process_data ORDER BY time DESC LIMIT 15" --database opcua_data --token "apiv3_9UrxnUA4yqnvtzELlnOpMdezNf8SjzmfibxkZrc-BRiQ2Mfhzvdj2mh6L12-BuisHJ6QWwfkhYdCUYL7t4W-LQ"
